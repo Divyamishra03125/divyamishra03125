@@ -105,16 +105,19 @@ public class DivyaMishra {
 
 ## 🚀 Featured Projects
 
-### 🏥 1. MediFlow – Hospital Management System
+### 🎬 1. StreamSphere2.O – AI-Assisted OTT Streaming Platform
 
-**Full-stack hospital management application**
+**Full-stack AI-powered entertainment streaming platform**
 
-- Built using **Spring Boot, React and PostgreSQL**
-- Patient, doctor and appointment management
-- REST API-based backend architecture
-- Structured database design and CRUD operations
+- Movie and web series discovery with search and filtering.
+- Sphere AI assistant for natural-language movie discovery
+  and regional recommendations.
+- Secure JWT authentication and role-based access control.
+- RESTful APIs and responsive React-based user interface.
+- AI-assisted personalized entertainment discovery.
 
-**Tech Stack:** `Java` `Spring Boot` `React` `PostgreSQL` `REST API`
+**Tech Stack:** `Java` `Spring Boot` `React`
+`PostgreSQL` `Spring Security` `JWT` `AI Integration`
 
 ### 🔍 2. RecallRadar – Product Recall Impact Analyzer
 
