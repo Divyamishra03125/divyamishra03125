@@ -1,63 +1,61 @@
- <div align="center">
 
-# Hi 👋, I'm Divya Mishra
+<div align="center">
 
-### ☕ Java Backend Developer | 💻 Full Stack Developer | 🤖 AI Enthusiast
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0077B6,100:00C2FF&height=220&section=header&text=Divya%20Mishra&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Java%20Backend%20Developer%20%7C%20Full%20Stack%20Developer&descAlignY=60&descSize=18" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=650&lines=Java+Backend+Developer;Spring+Boot+%7C+React+%7C+PostgreSQL;Full+Stack+Development+Enthusiast;Building+AI-Powered+Applications;Learning+DSA+with+Java;Always+Learning+New+Technologies" alt="Animated Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=750&lines=Java+Backend+Developer;Full+Stack+Developer;Spring+Boot+%7C+React+%7C+PostgreSQL;Building+AI-Powered+Applications;Exploring+Generative+AI;Passionate+About+Software+Engineering" alt="Typing Animation" />
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+![Profile Views](https://komarev.com/ghpvc/?username=Divyamishra03125&label=Profile%20Views&color=0077B6&style=for-the-badge)
+![GitHub Followers](https://img.shields.io/github/followers/Divyamishra03125?style=for-the-badge&logo=github&color=0077B6)
 
 </div>
 
 ---
 
-## 👩‍💻 About Me
+## 👨‍💻 About Me
+
+I am a **Computer Science and Engineering undergraduate (2027)** with hands-on project experience in Java backend development, full-stack application development and AI integration.
+
+I enjoy building secure, reliable and user-friendly applications that solve real-world problems using modern software engineering technologies.
 
 ```java
 public class DivyaMishra {
 
-    String role = "Java Backend Developer";
-    String education = "Computer Science Engineering";
+    String education = "B.Tech Computer Science & Engineering";
+    String graduation = "2027";
+    String role = "Java Backend & Full Stack Developer";
 
-    String[] skills = {
+    String[] technicalSkills = {
         "Java", "Spring Boot", "React",
         "PostgreSQL", "REST APIs", "SQL"
     };
 
-    String[] learning = {
-        "Spring Security",
-        "Microservices",
-        "Docker",
+    String[] interests = {
+        "Backend Engineering",
+        "Full Stack Development",
         "Generative AI",
-        "DSA in Java"
+        "Software Architecture"
     };
 
     int acceptedResearchPapers = 3;
 
-    String goal = "Become a skilled Software Engineer";
-
-    public void motivation() {
-        System.out.println(
-            "Keep Learning. Keep Building. Keep Growing."
-        );
-    }
+    String goal = "Build impactful software solutions";
 }
 ```
 
-- 🔭 Currently working on **Java and Spring Boot projects**
-- 🌱 Learning **Spring Security, Microservices, Docker and Generative AI**
-- 💻 Interested in **Backend Development and AI Integration**
-- 🧠 Practicing **Data Structures and Algorithms using Java**
-- 📚 Co-author of **3 accepted research papers**
-- 🎯 Goal: Build impactful software solutions and grow as a Software Engineer
-- ⚡ Passionate about solving real-world problems through technology
+- 🔭 Building full-stack applications using Java and Spring Boot.
+- 🌱 Exploring Microservices, Docker and Generative AI.
+- 🧠 Practicing Data Structures and Algorithms using Java.
+- 💻 Interested in backend engineering and AI-powered applications.
+- 📚 Co-author of 3 accepted research papers.
+- 🎓 IEEE Student Member.
+- 💼 Open to entry-level software engineering opportunities.
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## 🛠️ Technical Skills
 
 ### 💻 Programming Languages
 
@@ -72,21 +70,28 @@ public class DivyaMishra {
 ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
 ![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
 ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge&logo=fastapi&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
 
 ### 🎨 Frontend Development
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 
 ### 🗄️ Databases
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-### 🧰 Tools & Platforms
+### 🤖 Artificial Intelligence
+
+![Generative AI](https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge)
+![LLM Integration](https://img.shields.io/badge/LLM_Integration-008080?style=for-the-badge)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-7B2CBF?style=for-the-badge)
+
+### 🧰 Developer Tools
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -95,63 +100,107 @@ public class DivyaMishra {
 ![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
-### 🤖 AI & Emerging Technologies
-
-![Generative AI](https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![LLM Integration](https://img.shields.io/badge/LLM_Integration-008080?style=for-the-badge)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge)
-
 ---
 
 ## 🚀 Featured Projects
 
-### 🎬 1. StreamSphere2.O – AI-Assisted OTT Streaming Platform
+### 🎬 01. StreamSphere2.O — AI-Assisted OTT Streaming Platform
 
-**Full-stack AI-powered entertainment streaming platform**
+> An intelligent full-stack entertainment platform that combines modern streaming application architecture with AI-powered content discovery.
 
-- Movie and web series discovery with search and filtering.
-- Sphere AI assistant for natural-language movie discovery
-  and regional recommendations.
-- Secure JWT authentication and role-based access control.
-- RESTful APIs and responsive React-based user interface.
-- AI-assisted personalized entertainment discovery.
+**Key Features**
 
-**Tech Stack:** `Java` `Spring Boot` `React`
-`PostgreSQL` `Spring Security` `JWT` `AI Integration`
+- Movie and web series discovery with dedicated browsing sections.
+- Sphere AI assistant for natural-language entertainment discovery.
+- AI-assisted recommendations based on user preferences and regional interests.
+- Secure JWT-based authentication and role-based authorization.
+- Administrative functionality for entertainment content management.
+- RESTful backend services and responsive React-based user interface.
 
-### 🔍 2. RecallRadar – Product Recall Impact Analyzer
+**Project Highlight:** Integrates conversational AI into an OTT platform to simplify content discovery beyond conventional keyword-based searches.
 
-**AI-assisted product recall analysis platform**
+**Technology Stack**
 
-- Analyzes product recalls and their potential impact
-- Product and recall management
-- Search and filtering capabilities
-- AI-powered assistance
+`Java` `Spring Boot` `React.js` `PostgreSQL`
+`Spring Security` `JWT` `Spring Data JPA` `AI Integration`
 
-**Tech Stack:** `Java` `Spring Boot` `React` `PostgreSQL` `AI Integration`
+---
 
+### 🔍 02. RecallRadar — Product Recall Impact Analyzer
 
-### 🛡️ 4. SchemeGuard – AI-powered Civic-Tech Platform
+> An AI-assisted platform designed to improve product recall awareness and help users understand the potential impact of recalled products.
 
-**Intelligent welfare scheme assistance and scam detection platform**
+**Key Features**
 
-- Government welfare scheme eligibility assistance
-- Scam detection and awareness
-- Generative AI and machine learning integration
-- Focus on improving accessibility to government welfare information
+- Product recall information management.
+- Product search and advanced filtering.
+- AI-assisted recall impact analysis.
+- Centralized access to product recall information.
+- Interactive full-stack application interface.
 
-**Focus Areas:** `Civic Tech` `Generative AI` `Machine Learning` `Eligibility Analysis`
+**Project Highlight:** Combines structured product recall information with AI-assisted analysis to support informed consumer decisions.
+
+**Technology Stack**
+
+`Java` `Spring Boot` `React.js` `PostgreSQL`
+`REST APIs` `AI Integration`
+
+---
+
+### 🏥 03. MediFlow — Hospital Management System
+
+> A full-stack healthcare management application designed to streamline hospital administration and patient management.
+
+**Key Features**
+
+- Patient and doctor management.
+- Appointment scheduling and management.
+- Centralized healthcare records.
+- REST API-based backend architecture.
+- Relational database management and CRUD operations.
+
+**Project Highlight:** Provides a centralized digital solution for managing essential hospital workflows.
+
+**Technology Stack**
+
+`Java` `Spring Boot` `React.js` `PostgreSQL`
+`Spring Data JPA` `REST APIs`
+
+---
+
+<div align="center">
+
+[![Explore My Repositories](https://img.shields.io/badge/Explore_All_My_Projects-0077B6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Divyamishra03125?tab=repositories)
+
+</div>
+
+---
+
+## 📚 Research & Publications
+
+- Co-author of **3 accepted research papers**.
+- Interested in emerging technologies, software engineering and artificial intelligence.
+- Passionate about exploring research-driven solutions to real-world problems.
 
 ---
 
 ## 🏆 Certifications & Achievements
 
-- ☁️ **Microsoft Azure AI Fundamentals**
-- ☕ **Java & Advanced Java – GeeksforGeeks**
-- 🧠 **Data Structures and Algorithms**
-- 🤖 **Agentic AI Training – Infosys / ICT Academy**
-- 📚 **Co-author of 3 Accepted Research Papers**
-- 🎓 **IEEE Membership**
+| Certification / Achievement | Organization |
+|---|---|
+| Microsoft Azure AI Fundamentals | Microsoft |
+| Java & Advanced Java | GeeksforGeeks |
+| Data Structures and Algorithms | Technical Training |
+| Agentic AI Training | Infosys / ICT Academy |
+| 3 Accepted Research Papers | Research Contribution |
+
+---
+
+## 🎓 Professional Membership
+
+**IEEE Student Member**
+
+Interested in technical research, professional development, innovation and emerging engineering technologies.
 
 ---
 
@@ -159,29 +208,29 @@ public class DivyaMishra {
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Divyamishra03125&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Statistics" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-
-</div>
-
----
-
-## 🔥 GitHub Streak
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+<img width="41%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Divyamishra03125&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Languages" />
 
 </div>
 
 ---
 
-## 📈 Contribution Activity Graph
+## 🔥 GitHub Contribution Streak
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true" alt="Contribution Activity Graph" />
+<img width="75%" src="https://streak-stats.demolab.com/?user=Divyamishra03125&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Divyamishra03125&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Contribution Graph" />
 
 </div>
 
@@ -189,15 +238,33 @@ public class DivyaMishra {
 
 ## 🎯 Current Learning Roadmap
 
-- [x] Core Java & Object-Oriented Programming
-- [x] Spring Boot & REST APIs
-- [x] PostgreSQL & MySQL
-- [ ] Advanced Data Structures & Algorithms
-- [ ] Spring Security & JWT Authentication
-- [ ] Microservices Architecture
-- [ ] Docker & Deployment
-- [ ] Generative AI Integration
-- [ ] System Design Fundamentals
+| Technology | Progress |
+|---|---|
+| Core Java & OOP | ✅ Completed |
+| Spring Boot & REST APIs | ✅ Completed |
+| PostgreSQL & MySQL | ✅ Completed |
+| React.js | 🔄 Practicing |
+| Spring Security & JWT | 🔄 Improving |
+| Data Structures & Algorithms | 🔄 Learning |
+| Microservices Architecture | 🔄 Learning |
+| Docker & Deployment | 🔄 Learning |
+| Generative AI Integration | 🔄 Exploring |
+| System Design Fundamentals | 📌 Upcoming |
+
+---
+
+## 💼 Open to Opportunities
+
+I am actively looking for entry-level opportunities where I can apply my technical knowledge, contribute to meaningful projects and grow as a software engineer.
+
+**Preferred Roles**
+
+- Java Developer
+- Java Backend Developer
+- Full Stack Developer
+- Software Engineer
+- Associate Software Engineer
+- Graduate Engineer Trainee
 
 ---
 
@@ -205,9 +272,9 @@ public class DivyaMishra {
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Divyamishra03125)
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME)
+<!-- Add your LinkedIn profile URL here -->
 
 </div>
 
@@ -215,8 +282,12 @@ public class DivyaMishra {
 
 <div align="center">
 
-### 💡 "Consistency, curiosity, and continuous learning are the keys to growth."
+### 💡 Developer Philosophy
 
-**⭐ Thanks for visiting my GitHub profile!**
+*"Learn continuously. Build purposefully. Improve consistently."*
+
+### ⭐ Thank you for visiting my GitHub profile!
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0077B6,100:00C2FF&height=120&section=footer" width="100%" />
 
 </div>
